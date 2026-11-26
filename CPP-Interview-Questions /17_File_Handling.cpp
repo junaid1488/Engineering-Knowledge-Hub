@@ -12,9 +12,4 @@ int main() {
     string line;
     getline(in, line);
 
-    cout << line << '\n';
-
-    in.close();
-
-    return 0;
-}
+    cout << line << '
