@@ -11,5 +11,3 @@ int main() {
 
     string line;
     getline(in, line);
-
-    cout << line << '\n';
