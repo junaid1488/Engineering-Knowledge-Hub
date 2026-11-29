@@ -8,5 +8,3 @@ int main() {
     out.close();
 
     ifstream in("sample.txt");
-
-    string line;
