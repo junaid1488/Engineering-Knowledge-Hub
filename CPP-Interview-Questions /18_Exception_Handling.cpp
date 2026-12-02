@@ -9,6 +9,4 @@ int main() {
         if (b == 0)
             throw runtime_error("Division by zero");
 
-        cout << a / b << '\n';
-    }
-    catch (const exception& e) 
+        cout << a / b << '\n'
