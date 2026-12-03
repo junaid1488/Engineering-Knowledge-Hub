@@ -11,4 +11,3 @@ int main() {
 
         cout << a / b << '\n';
     }
-    catch (const exception& e
