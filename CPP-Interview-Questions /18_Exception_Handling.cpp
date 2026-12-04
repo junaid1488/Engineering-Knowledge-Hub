@@ -12,9 +12,4 @@ int main() {
         cout << a / b << '\n';
     }
     catch (const exception& e) {
-        cout << e.what() << '\n';
-    }
-
-    return 0;
-}
-
+        cout << e.what() << '\n
