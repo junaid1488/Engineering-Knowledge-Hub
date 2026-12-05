@@ -13,7 +13,4 @@ int main() {
     }
     catch (const exception& e) {
         cout << e.what() << '\n';
-    }
-
-    return 0;
-}
+    
