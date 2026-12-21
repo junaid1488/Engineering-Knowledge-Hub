@@ -4,6 +4,3 @@ using namespace std;
 int main() {
     try {
         int a, b;
-        cin >> a >> b;
-
-        if (b 
