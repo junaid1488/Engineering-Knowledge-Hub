@@ -11,6 +11,3 @@ int main() {
             throw runtime_error("Division by zero");
 
         cout << a / b << '\n';
-    }
-    catch (const exception& e) {
-        cout << e.what() << '\n
